@@ -1,0 +1,8 @@
+# Mỗi dòng một link group Facebook mà tài khoản Facebook của bạn đã là thành viên.
+# Dòng bắt đầu bằng # là ghi chú, app bỏ qua. Muốn bật một nhóm: xoá dấu # ở đầu dòng link.
+# Muốn group nào tìm thêm từ riêng: thêm " | từ 1, từ 2" sau link.
+# Có hơn 5 group thì mỗi lượt đọc 5 group, xoay vòng.
+
+# Ví dụ:
+# Cộng đồng sự kiện
+# https://www.facebook.com/groups/ten-nhom-cua-ban/ | sự kiện, báo giá

@@ -1,0 +1,22 @@
+{
+  "_huong_dan": "Danh sách công ty/khách hàng mục tiêu đang theo dõi. Công ty có tên khớp 'ten' hoặc một trong 'ten_khac' (không phân biệt hoa thường, dấu) thì được cộng điểm. 'loai': 'brand' | 'agency' | 'doi-tac'. 'khach_cu': true = khách hàng cũ. Sửa thoải mái, không cần khởi động lại app.",
+  "cong_ty": [
+    {
+      "ten": "Công ty Mẫu A",
+      "ten_khac": [
+        "Sample Co A"
+      ],
+      "loai": "brand",
+      "nganh": "FMCG"
+    },
+    {
+      "ten": "Agency Mẫu B",
+      "ten_khac": [
+        "Sample Agency B"
+      ],
+      "loai": "agency",
+      "nganh": "activation / sự kiện"
+    }
+  ],
+  "bo_qua": []
+}

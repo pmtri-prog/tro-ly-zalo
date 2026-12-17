@@ -1,0 +1,18 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+# Session credentials + message log. `data/session.json` is a full account
+# takeover if it leaks — it is the logged-in Zalo cookie, not a revocable token.
+data/
+
+# Kiến thức riêng cho AI (giá, khách…). Chỉ commit bản .example.
+ai-context.md
+*.log
+*.pem
+*.key
+*.token
+.DS_Store
+.claude/
+macos/build/

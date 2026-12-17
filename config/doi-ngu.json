@@ -1,0 +1,14 @@
+{
+  "_ghi_chu": "Đội nội bộ. AI đọc nhóm, danh bạ dự án và báo cáo đều theo file này. Sửa xong có hiệu lực ở lượt đọc nhóm kế tiếp. uid = mã Zalo của người đó (xem trong danh bạ dự án). Ai không có trong danh sách này và không phải tài khoản Zalo của công ty thì được coi là phía khách hàng.",
+  "thanh_vien": [
+    {
+      "uid": "",
+      "ten": "Nguyễn Văn A",
+      "goi_la": [
+        "A"
+      ],
+      "vai_tro": "Quản lý"
+    }
+  ],
+  "nhom_noi_bo": []
+}

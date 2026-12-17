@@ -1,0 +1,43 @@
+{
+  "_huong_dan": "Từ khoá dùng để quét và chấm điểm. 'tim_kiem' = gõ vào ô tìm kiếm của các trang tuyển dụng. 'chuc_danh' = chức danh trong tin tuyển dụng, kèm điểm. 'nganh' = chữ trong tên công ty/mô tả cho biết đúng ngành. 'agency' = dấu hiệu công ty là agency. 'loai_tru' = công ty có chữ này thì bỏ (headhunt, đăng hộ). 'facebook' = từ khoá lọc bài trong group, kèm điểm. 'facebook_tim' = kho từ gõ vào ô tìm kiếm của group ở tab Facebook. Điểm âm trong 'facebook' = dấu hiệu bài quảng cáo dịch vụ / không liên quan.",
+  "tim_kiem": [
+    "trade marketing",
+    "activation",
+    "brand manager",
+    "event executive"
+  ],
+  "chuc_danh": [
+    { "chu": "activation", "diem": 35 },
+    { "chu": "trade marketing", "diem": 30 },
+    { "chu": "event", "diem": 20 },
+    { "chu": "sự kiện", "diem": 20 },
+    { "chu": "brand manager", "diem": 25 },
+    { "chu": "marketing manager", "diem": 20 }
+  ],
+  "nganh": [
+    "mỹ phẩm", "beauty", "fmcg", "hàng tiêu dùng", "thực phẩm", "đồ uống"
+  ],
+  "agency": [
+    "agency", "communication", "truyền thông", "event", "sự kiện", "activation", "advertising", "media"
+  ],
+  "loai_tru": [
+    "headhunt", "recruitment", "tuyển dụng", "nhân sự", "staffing", "manpower", "confidential", "bảo mật"
+  ],
+  "facebook_tim": [
+    "tìm agency", "tìm đơn vị", "tìm ncc", "báo giá", "sự kiện", "activation"
+  ],
+  "facebook": [
+    { "chu": "tìm agency", "diem": 35 },
+    { "chu": "tìm đơn vị", "diem": 30 },
+    { "chu": "cần đối tác", "diem": 25 },
+    { "chu": "báo giá", "diem": 15 },
+    { "chu": "activation", "diem": 30 },
+    { "chu": "cần thuê", "diem": 25 },
+    { "chu": "cần tìm", "diem": 15 },
+    { "chu": "nhận làm", "diem": -20 },
+    { "chu": "cho thuê", "diem": -20 },
+    { "chu": "bên em chuyên", "diem": -25 },
+    { "chu": "inbox em", "diem": -10 },
+    { "chu": "đồ án", "diem": -20 }
+  ]
+}

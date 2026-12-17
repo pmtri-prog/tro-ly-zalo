@@ -1,0 +1,26 @@
+{
+  "compilerOptions": {
+    "target": "ES2023",
+    "lib": ["ES2023", "DOM"],  // DOM: code chạy trong trang Facebook (page.evaluate)
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "allowImportingTsExtensions": true,
+    "erasableSyntaxOnly": true,
+    "verbatimModuleSyntax": true,
+    "noEmit": true,
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "skipLibCheck": true,
+    "types": ["node"],
+
+    // zca-js ships `index.d.ts` containing `export * from "./dist"` — a directory
+    // import, which NodeNext resolution (correctly) refuses. Node itself is fine
+    // because the runtime entry is dist/index.js via package exports; only the
+    // types are broken. Point TS straight at them rather than downgrading the
+    // whole project to "bundler" resolution and lying about how Node loads code.
+    "paths": {
+      "zca-js": ["./node_modules/zca-js/dist/index.d.ts"]
+    }
+  },
+  "include": ["src/**/*.ts"]
+}
